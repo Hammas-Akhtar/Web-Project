@@ -1,0 +1,537 @@
+:root {
+    --pak-green: #207144;
+    --gold-yellow: #ffcc00;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar CSS */
+.navbar {
+    background-color: var(--pak-green);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section Style */
+.hero {
+    background-color: var(--pak-green);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+
+.btn-explore {
+    background-color: var(--gold-yellow);
+    color: #333;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.btn-explore:hover {
+    transform: scale(1.05);
+}
+
+/* Top Destination CSS*/
+.destinations-section {
+    padding: 80px 5%;
+    background-color: #f9f9f9; 
+    text-align: center;
+}
+
+.section-title-gold {
+    color: #ffcc00;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.dest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dest-card {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-banner {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.green-bg { background-color: #207144; }
+.gold-bg { background-color: #ffcc00; }
+
+.card-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card-content {
+    padding: 25px;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    color: #207144;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.location-tag {
+    font-size: 0.9rem;
+    color: #777;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.pin {
+    color: #e91e63;
+    margin-right: 8px;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 1024px) {
+    .dest-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 768px) {
+    .dest-grid {
+        grid-template-columns: 1fr;
+    }
+    .section-title-gold {
+        font-size: 2rem;
+    }
+}
+
+/* Culture Section CSS */
+.culture-section {
+    padding: 80px 5%;
+    background-color: #f5f7f6; 
+    text-align: center;
+}
+
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.culture-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-5px);
+}
+
+.culture-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.culture-card-title {
+    color: #207144; 
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.culture-list {
+    list-style: none;
+    padding: 0;
+    text-align: left; 
+}
+
+.culture-list li {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.culture-list li::before {
+    content: "•";
+    color: #333;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.culture-list li strong {
+    color: #333;
+}
+
+@media (max-width: 1024px) {
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Travel Tips CSS */
+.tips-section {
+    padding: 80px 5%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.tip-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06); 
+    border: 1px solid #f0f0f0;
+}
+
+.tip-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tip-icon {
+    font-size: 1.8rem;
+}
+
+.tip-header h3 {
+    color: #207144; 
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.tip-list {
+    list-style: none;
+    padding: 0;
+}
+
+.tip-list li {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.tip-list li strong {
+    color: #333;
+}
+
+@media (max-width: 850px) {
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Gallery Section CSS */
+.gallery-section {
+    padding: 80px 5%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.gallery-subtext {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1rem;
+}
+
+.gallery-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-card {
+    background: #f8f9f8; 
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.form-title {
+    color: #207144; 
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.btn-share-story {
+    width: 100%;
+    background-color: #ffcc00;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.empty-gallery-msg {
+    margin-top: 60px;
+    color: #555;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+/* Map CSS */
+.map-section {
+    padding: 60px 5%;
+    background-color: #f5f7f6;
+    text-align: center;
+}
+
+.map-subtext {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.map-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+    height: 450px;
+}
+
+.map-container {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    background: #e1ede6;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.map-polygon {
+    background-color: #9ab9a9; 
+    height: 500px;
+    width: 100%;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 30%, 90% 80%, 65% 100%, 35% 100%, 0% 70%, 15% 20%);
+    position: relative;
+}
+
+.marker {
+    position: absolute;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.marker:hover {
+    transform: scale(1.2);
+}
+
+.marker-dot {
+    width: 18px;
+    height: 18px;
+    background-color: #ffcc00; 
+    border: 3px solid #207144; 
+    border-radius: 50%;
+}
+
+.marker-label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #207144;
+    margin-bottom: 4px;
+    position: absolute;
+    top: -20px;
+}
+
+/* Footer CSS */
+.main-footer {
+    background-color: #004d26; 
+    color: #ffffff;           
+    padding: 60px 20px;       
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+
+.footer-content strong {
+    color: #ffcc00; 
+    font-weight: 600;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Mobile Menu CSS */
+.menu-toggle {
+    display: none; 
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.menu-toggle span {
+    width: 30px;
+    height: 3px;
+    background: var(--white);
+    border-radius: 10px;
+    transition: all 0.3s linear;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex; 
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--pak-green);
+        position: absolute;
+        top: 60px; 
+        left: 0;
+        padding: 20px 0;
+        text-align: center;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
